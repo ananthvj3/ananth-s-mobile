@@ -1,0 +1,198 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+header {
+    display: flex;
+    width: 100vw;
+    height: 10vh;
+    align-items: center;
+    justify-content: space-around;
+    padding: 0 50px;
+     background: #202020; /* solid dark color */
+  color: #fff;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+   
+   
+    position: sticky; /* Sticks to top */
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+.logo{
+  background: linear-gradient(45deg, #ff6a00, #ee0979);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  cursor: pointer;
+}
+.logo h1{
+     font-family: "Dancing Script", cursive;
+  font-weight: 300;
+  font-style: normal;
+ 
+
+}
+
+
+
+nav ul {
+    display: flex;
+    gap: 40px;
+}
+
+nav ul li {
+    list-style: none;
+    font-size: 1.2em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    position: relative;
+
+}
+nav  ul li:hover{
+    transform:scale(1.05)
+}
+.active-menu{
+    border:0px solid;
+    padding:7px 20px;
+    color:black;
+    background-color: white;
+    border-radius:20px;
+}
+
+@media (max-width: 768px) {
+  header {
+    
+    height: auto;
+    padding: 10px 20px;
+    text-align: center;
+    & .logo h1{
+        font-size: 20px;
+    }
+
+  }
+
+  nav ul {
+   
+    gap: 15px;
+    padding: 10px 0;
+  }
+
+  nav ul li a {
+    font-size: 15px;
+  }
+
+  .active-menu {
+    padding: 5px 15px;
+    font-size: 0.9em;
+  }
+}
+.cart-icon{
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+@media(max-width:450px){
+  header .logo h1 {
+    font-size: 15px;
+  }
+  header nav ul li a{
+    font-size: 15px;
+  }
+  header .cart-icon{
+    font-size: 1rem;
+  }
+}
+
+
+/*Cart*/
+
+.cart{
+  position: fixed;
+  border:0px solid;
+  width:400px;
+  height:100vh;
+  background: white;
+  z-index: 1000;
+  left:0;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 20px 10px;
+  gap: 10px;
+  color: #000;
+}
+
+.cart div:nth-child(1) button{
+  width: 30px;
+  height: 30px;
+  font-size: 1.2em;
+  float: inline-end;
+  cursor: pointer;
+  border: none;
+}
+
+.cart div:nth-child(2){
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.cart .table-container{
+  flex: 1;
+  overflow-y: scroll;
+}
+
+.cart table img{
+  width: 8vw;
+  height: 10vh;
+}
+
+.cart table td{
+  padding: 5px;
+}
+
+.cart table td:nth-child(2){
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.cart table td:nth-child(2) div{
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  gap: 10px;
+}
+
+.cart table td:nth-child(2) div button{
+  padding: 4px 8px;
+  border: none;
+  box-shadow: 0px 0px 3px 0px grey;
+  cursor: pointer;
+}
+
+.cart .checkout-btn button{
+  width: 100%;
+  height: 5vh;
+  border: none;
+  outline: none;
+  background: red;
+  color: #fff;
+  cursor: pointer;
+  
+}
+
+.cart .checkout-btn button:hover{
+  background: #fff;
+  color: red;
+}
+.cart .table-container table .delete-btn{
+   padding: 4px 8px;
+  border: none;
+  box-shadow: 0px 0px 3px 0px grey;
+  cursor: pointer;
+}

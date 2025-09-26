@@ -1,0 +1,467 @@
+{
+  "mobiles": [
+    {
+      "id": 1,
+      "brand": "Samsung",
+      "model": "Galaxy S24",
+      "price": 749,
+      "currency": "USD",
+      "ram_gb": 8,
+      "storage_gb": 256,
+      "color": "Phantom Black",
+      "rating": 4.6,
+      "stock": 32,
+      "inStock": true,
+      "image": [
+        {
+          "img": "https://res.cloudinary.com/dkvncu6jk/image/upload/v1758099413/samsung_s24_mmc5cf.jpg",
+          "alt": "Samsung Galaxy S24"
+        },
+        {
+            "img":"https://res.cloudinary.com/dkvncu6jk/image/upload/v1758260185/samsung_s24_2_glso58.jpg"
+        }
+      ],
+      "description": "Flagship with great camera and AMOLED display."
+    },
+    {
+      "id": 2,
+      "brand": "Apple",
+      "model": "iPhone 15",
+      "price": 799,
+      "currency": "USD",
+      "ram_gb": 6,
+      "storage_gb": 128,
+      "color": "Starlight",
+      "rating": 4.7,
+      "stock": 20,
+      "inStock": true,
+      "image": [
+        {
+          "img": "https://res.cloudinary.com/dkvncu6jk/image/upload/v1758183482/iphone_15_vh6n3h.jpg",
+          "alt": "Apple iPhone 15"
+        },
+        {
+            "img":"https://res.cloudinary.com/dkvncu6jk/image/upload/v1758260209/oiphon15_2_sarjgw.jpg"
+        }
+      ],
+      "description": "Fast performance, excellent ecosystem, great camera."
+    },
+    {
+      "id": 3,
+      "brand": "Google",
+      "model": "Pixel 8",
+      "price": 599,
+      "currency": "USD",
+      "ram_gb": 8,
+      "storage_gb": 128,
+      "color": "Hazel",
+      "rating": 4.5,
+      "stock": 0,
+      "inStock": false,
+      "image": [
+        {
+          "img": "https://res.cloudinary.com/dkvncu6jk/image/upload/v1758184454/pixel_8_ajnoml.jpg",
+          "alt": "Google Pixel 8"
+        },
+        {
+
+            "img":"https://res.cloudinary.com/dkvncu6jk/image/upload/v1758260327/pixel8_2_ybmgt4.jpg"
+        }
+      ],
+      "description": "Pure Android experience with strong camera AI."
+    },
+    {
+      "id": 4,
+      "brand": "OnePlus",
+      "model": "OnePlus 12R",
+      "price": 499,
+      "currency": "USD",
+      "ram_gb": 12,
+      "storage_gb": 256,
+      "color": "Blue Marble",
+      "rating": 4.4,
+      "stock": 40,
+      "inStock": true,
+      "image": [
+        {
+          "img": "https://res.cloudinary.com/dkvncu6jk/image/upload/v1758184462/onepuls_12r_x7jlqt.jpg",
+          "alt": "OnePlus 12R"
+        },
+        {
+            "img":"https://res.cloudinary.com/dkvncu6jk/image/upload/v1758260423/oneplus12r_2_ftjd6o.jpg"
+        }
+      ],
+      "description": "Smooth OxygenOS, high refresh-rate display."
+    },
+    {
+      "id": 5,
+      "brand": "Xiaomi",
+      "model": "Redmi Note 13",
+      "price": 229,
+      "currency": "USD",
+      "ram_gb": 6,
+      "storage_gb": 128,
+      "color": "White",
+      "rating": 4.2,
+      "stock": 0,
+      "inStock": false,
+      "image": [
+        {
+          "img": "https://res.cloudinary.com/dkvncu6jk/image/upload/v1758184472/redme_note13_pqmtnv.jpg",
+          "alt": "Xiaomi Redmi Note 13"
+        },
+        {
+            "img":"https://res.cloudinary.com/dkvncu6jk/image/upload/v1758260437/redmenoe13_2_sjuir2.jpg"
+        }
+      ],
+      "description": "Great value for money with large battery."
+    },
+    {
+      "id": 6,
+      "brand": "Realme",
+      "model": "Realme 12 Pro",
+      "price": 299,
+      "currency": "USD",
+      "ram_gb": 8,
+      "storage_gb": 128,
+      "color": "Sunset Gold",
+      "rating": 4.1,
+      "stock": 55,
+      "inStock": true,
+      "image": [
+        {
+            "img":"https://res.cloudinary.com/dkvncu6jk/image/upload/v1758260446/reame_12pro_nhowux.jpg"
+        },
+        {
+            
+            "img":""
+        
+        }
+      ],
+      "description": "Balanced specs and fast charging."
+    },
+    {
+      "id": 7,
+      "brand": "Motorola",
+      "model": "Moto G Power",
+      "price": 199,
+      "currency": "USD",
+      "ram_gb": 4,
+      "storage_gb": 64,
+      "color": "Slate Grey",
+      "rating": 4.0,
+      "stock": 70,
+      "inStock": true,
+      "image": [
+        {
+            "img":"https://res.cloudinary.com/dkvncu6jk/image/upload/v1758260510/vivo_1_e7djs5.jpg"
+        },
+        {
+            "img":"https://res.cloudinary.com/dkvncu6jk/image/upload/v1758260468/moto_g_2_npvtmq.jpg"
+        }
+      ],
+      "description": "Excellent battery life at an affordable price."
+    },
+    {
+      "id": 8,
+      "brand": "Sony",
+      "model": "Xperia 1 V",
+      "price": 1099,
+      "currency": "USD",
+      "ram_gb": 12,
+      "storage_gb": 512,
+      "color": "Black",
+      "rating": 4.3,
+      "stock": 8,
+      "inStock": true,
+      "image": [
+       {
+            "img":"https://res.cloudinary.com/dkvncu6jk/image/upload/v1758260477/xperia_1_d2pbyr.jpg"
+        },
+        {
+            "img":"https://res.cloudinary.com/dkvncu6jk/image/upload/v1758260485/xperia_2_wenzu9.jpg"
+        }
+      ],
+      "description": "Great for creators — pro video and audio features."
+    },
+    {
+      "id": 9,
+      "brand": "Oppo",
+      "model": "Find X7",
+      "price": 699,
+      "currency": "USD",
+      "ram_gb": 12,
+      "storage_gb": 256,
+      "color": "Glacier Blue",
+      "rating": 4.4,
+      "stock": 0,
+      "inStock": false,
+      "image": [
+        {
+            "img":"https://res.cloudinary.com/dkvncu6jk/image/upload/v1758260492/oppo_1_rqvjan.jpg"
+        },
+        {
+            "img":"https://res.cloudinary.com/dkvncu6jk/image/upload/v1758260513/oppo_2_m4mdwf.jpg"
+        }
+      ],
+      "description": "Premium design, fast charging and beautiful display."
+    },
+    {
+      "id": 10,
+      "brand": "Vivo",
+      "model": "Vivo V29",
+      "price": 399,
+      "currency": "USD",
+      "ram_gb": 8,
+      "storage_gb": 128,
+      "color": "Aurora",
+      "rating": 4.2,
+      "stock": 45,
+      "inStock": true,
+      "image": [
+        {
+            "img":"https://res.cloudinary.com/dkvncu6jk/image/upload/v1758260510/vivo_1_e7djs5.jpg"
+        },
+        {
+            "img":"https://res.cloudinary.com/dkvncu6jk/image/upload/v1758260509/vivo_2_q35v4j.jpg"
+        }
+      ],
+      "description": "Good camera features and sleek design."
+    }
+  ],
+
+
+  
+ "tablets": [
+    {
+      "id": 1,
+      "brand": "Apple",
+      "model": "iPad Pro 12.9 (2024)",
+      "price": 1099,
+      "currency": "USD",
+      "ram_gb": 8,
+      "storage_gb": 256,
+      "color": "Space Gray",
+      "rating": 4.8,
+      "stock": 15,
+      "inStock": true,
+      "image": [
+        {
+          "img": "https://res.cloudinary.com/dkvncu6jk/image/upload/v1758266142/ipad_1_ssj1n7.jpg",
+          "alt": "Apple iPad Pro 12.9"
+        },
+        {
+          "img": "https://res.cloudinary.com/dkvncu6jk/image/upload/v1758266141/ipad_2_xijwnq.jpg"
+        }
+      ],
+      "description": "Powerful M2 chip, Liquid Retina XDR display, great for professionals."
+    },
+    {
+      "id": 2,
+      "brand": "Samsung",
+      "model": "Galaxy Tab S9 Ultra",
+      "price": 1199,
+      "currency": "USD",
+      "ram_gb": 12,
+      "storage_gb": 512,
+      "color": "Graphite",
+      "rating": 4.7,
+      "stock": 10,
+      "inStock": true,
+      "image": [
+        {
+          "img": "https://res.cloudinary.com/dkvncu6jk/image/upload/v1758266141/samsung_tab_1_fwmbev.jpg",
+          "alt": "Samsung Galaxy Tab S9 Ultra"
+        },
+        {
+          "img": "https://res.cloudinary.com/dkvncu6jk/image/upload/v1758266141/samsun_tab_2_pt4nwm.jpg"
+        }
+      ],
+      "description": "Massive AMOLED screen, S-Pen support, multitasking powerhouse."
+    },
+    {
+      "id": 3,
+      "brand": "Xiaomi",
+      "model": "Xiaomi Pad 6",
+      "price": 449,
+      "currency": "USD",
+      "ram_gb": 8,
+      "storage_gb": 256,
+      "color": "Blue",
+      "rating": 4.3,
+      "stock": 30,
+      "inStock": true,
+      "image": [
+        {
+          "img": "https://res.cloudinary.com/dkvncu6jk/image/upload/v1758266141/xiaomi_1_rjuwyh.jpg",
+          "alt": "Xiaomi Pad 6"
+        },
+        {
+          "img": "https://res.cloudinary.com/dkvncu6jk/image/upload/v1758266141/xiaomi_2_rku6bf.jpg"
+        }
+      ],
+      "description": "Affordable Android tablet with Snapdragon chip and 120Hz display."
+    },
+    {
+      "id": 4,
+      "brand": "Lenovo",
+      "model": "Tab P12 Pro",
+      "price": 599,
+      "currency": "USD",
+      "ram_gb": 6,
+      "storage_gb": 128,
+      "color": "Storm Grey",
+      "rating": 4.2,
+      "stock": 25,
+      "inStock": true,
+      "image": [
+        {
+          "img": "https://res.cloudinary.com/dkvncu6jk/image/upload/v1758266140/lenona_1_ih0mwy.jpg",
+          "alt": "Lenovo Tab P12 Pro"
+        },
+        {
+          "img": "https://res.cloudinary.com/dkvncu6jk/image/upload/v1758266141/lenova_2_jyuixr.jpg"
+        }
+      ],
+      "description": "Solid productivity tablet with keyboard and pen support."
+    },
+    {
+      "id": 5,
+      "brand": "Microsoft",
+      "model": "Surface Pro 9",
+      "price": 1399,
+      "currency": "USD",
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "color": "Platinum",
+      "rating": 4.6,
+      "stock": 12,
+      "inStock": true,
+      "image": [
+        {
+          "img": "https://res.cloudinary.com/dkvncu6jk/image/upload/v1758266140/microsoft_1_nj5inr.jpg",
+          "alt": "Microsoft Surface Pro 9"
+        },
+        {
+          "img": "https://res.cloudinary.com/dkvncu6jk/image/upload/v1758266140/microsoft_2_deyjll.jpg"
+        }
+      ],
+      "description": "2-in-1 flexibility with Windows 11 and powerful performance."
+    },
+    {
+      "id": 6,
+      "brand": "Huawei",
+      "model": "MatePad Pro 13.2",
+      "price": 799,
+      "currency": "USD",
+      "ram_gb": 12,
+      "storage_gb": 256,
+      "color": "Emerald Green",
+      "rating": 4.4,
+      "stock": 20,
+      "inStock": true,
+      "image": [
+        {
+          "img": "https://res.cloudinary.com/dkvncu6jk/image/upload/v1758266141/hauweie_2_wj8eqv.jpg",
+          "alt": "Huawei MatePad Pro 13.2"
+        },
+        {
+          "img": "https://res.cloudinary.com/dkvncu6jk/image/upload/v1758266140/hauwei_1_xzfhbi.png"
+        }
+      ],
+      "description": "Ultra-slim tablet with OLED display and stylus support."
+    },
+    {
+      "id": 7,
+      "brand": "Amazon",
+      "model": "Fire HD 10 (2023)",
+      "price": 149,
+      "currency": "USD",
+      "ram_gb": 4,
+      "storage_gb": 64,
+      "color": "Black",
+      "rating": 3.9,
+      "stock": 100,
+      "inStock": true,
+      "image": [
+        {
+          "img": "https://res.cloudinary.com/dkvncu6jk/image/upload/v1758266140/amazon_1_lp3xeu.jpg",
+          "alt": "Amazon Fire HD 10"
+        },
+        {
+          "img": "https://res.cloudinary.com/dkvncu6jk/image/upload/v1758266140/amazon_2_k99f0y.webp"
+        }
+      ],
+      "description": "Budget tablet great for media consumption and Kindle books."
+    },
+    {
+      "id": 8,
+      "brand": "Oppo",
+      "model": "Oppo Pad 2",
+      "price": 499,
+      "currency": "USD",
+      "ram_gb": 8,
+      "storage_gb": 128,
+      "color": "Silver Grey",
+      "rating": 4.2,
+      "stock": 18,
+      "inStock": true,
+      "image": [
+        {
+          "img": "https://res.cloudinary.com/dkvncu6jk/image/upload/v1758266139/oppo_1_w833qo.jpg",
+          "alt": "Oppo Pad 2"
+        },
+        {
+          "img": "https://res.cloudinary.com/dkvncu6jk/image/upload/v1758266139/oppo_2_dz7ltk.jpg"
+        }
+      ],
+      "description": "Well-balanced Android tablet with 144Hz display."
+    },
+    {
+      "id": 9,
+      "brand": "Realme",
+      "model": "Realme Pad X",
+      "price": 299,
+      "currency": "USD",
+      "ram_gb": 6,
+      "storage_gb": 128,
+      "color": "Glacier Blue",
+      "rating": 4.1,
+      "stock": 40,
+      "inStock": true,
+      "image": [
+        {
+          "img": "https://res.cloudinary.com/dkvncu6jk/image/upload/v1758266139/realme_11_myl3aw.webp",
+          "alt": "Realme Pad X"
+        },
+        {
+          "img": "https://res.cloudinary.com/dkvncu6jk/image/upload/v1758266139/realme_2_hxcyv9.webp"
+        }
+      ],
+      "description": "Lightweight tablet with Dolby Atmos speakers."
+    },
+    {
+      "id": 10,
+      "brand": "Honor",
+      "model": "Honor Pad V8 Pro",
+      "price": 399,
+      "currency": "USD",
+      "ram_gb": 8,
+      "storage_gb": 256,
+      "color": "Dark Blue",
+      "rating": 4.3,
+      "stock": 22,
+      "inStock": true,
+      "image": [
+        {
+          "img": "https://res.cloudinary.com/dkvncu6jk/image/upload/v1758266139/honor_1_akypz0.jpg",
+          "alt": "Honor Pad V8 Pro"
+        },
+        {
+          "img": "https://res.cloudinary.com/dkvncu6jk/image/upload/v1758266139/honor_2_toyuu4.jpg"
+        }
+      ],
+      "description": "Affordable large-screen tablet with stylus support."
+    }
+  ]
+}
