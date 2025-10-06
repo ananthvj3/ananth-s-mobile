@@ -1,6 +1,6 @@
 import React, { useContext, useState } from 'react'
 import "./card.css"
-import Button from './Button'
+
 import { useNavigate } from 'react-router-dom'
 import GlobalContext from '../GlobalContext'
 
@@ -61,14 +61,16 @@ const Card = ({ productData }) => {
                                             </td>
                                         </tr>
                                         <tr>
-                                            <td><Button
-                                                text={"Add to Cart"}
+                                            <td><button
+                                               
                                                 onClick={() => handleCart(item)}
-                                            /></td>
-                                            <td><Button
-                                                text={"View Details"}
+                                                className='add-to-cart'
+                                            >Add to Cart </button></td>
+                                            <td><button
+                                                
                                                 onClick={() => handleData(item)}
-                                            /></td>
+                                                className='view-datails'
+                                            >View Details</button></td>
                                         </tr>
                                     </tbody>
                                 </table>

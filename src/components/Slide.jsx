@@ -9,6 +9,7 @@ export default function SimpleSlider({ img }) {
         speed: 500,
         slidesToShow: 1,
         slidesToScroll: 1,
+        
     };
 
     console.log(img)

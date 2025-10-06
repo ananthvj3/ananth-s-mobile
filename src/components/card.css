@@ -1,7 +1,9 @@
 .grid-card{
       display: grid;
    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-  gap: 20px;
+  gap: 100px;
+ 
+  
   
  
 }
@@ -10,6 +12,9 @@
     box-shadow: 0 0 10px black;
     border-radius: 10px;
     place-items: center;
+    background: rgba(255, 255, 255, 0.08); 
+  backdrop-filter: blur(10px);
+  color: #fff;
 
 }
  .img-container img{
@@ -17,6 +22,7 @@
  width:100%;
  height:50vh;
  position:relative;
+ border-radius: 10px;
  
 }
 
@@ -28,10 +34,35 @@
   text-align: start;
   padding: 5px;
 }
-
+.grid-card figure table td button{
+  padding:10px 20px;
+  border:none;
+  outline:none;
+  border-radius: 8px;
+  cursor:pointer;
+    
+}
+.grid-card figure table td .add-to-cart{
+  background: linear-gradient(135deg, #FFD700, #FFC300);
+  color: #1a1a1a;  
+}
+.grid-card figure table td .add-to-cart:hover{
+   background: linear-gradient(135deg, #FFC300, #FFB000); 
+  transform: scale(1.05);
+ 
+}
+.grid-card figure table td .view-datails{
+    background: linear-gradient(135deg, #00c6ff, #0072ff); /* bright blue */
+  color: #fff;
+}
+.grid-card figure table td .view-datails:hover{
+background: linear-gradient(135deg, #0072ff, #0044cc);
+  transform: scale(1.05);
+}
 .grid-card figure table th{
   display: flex;
 }
+
 /*product-details*/
 .product-details{
 

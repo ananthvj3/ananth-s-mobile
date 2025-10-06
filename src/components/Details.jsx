@@ -1,12 +1,29 @@
-import React from 'react'
+import React, { useContext } from 'react'
 import { useLocation } from 'react-router-dom'
 import SimpleSlider from './Slide'
 import Button from './Button'
+import "./Navbar.css";
+import GlobalContext from '../GlobalContext'
 
 const Details = () => {
+    const { setCart } = useContext(GlobalContext)
+    const handleCart = (item) => {
+        setCart(prev => {
+            const exitcart = prev.find(p => p.model === item.model)
+
+            if (exitcart) {
+                return prev;
+            }
+            else {
+                alert("Cart Added Successfully!")
+                return [...prev, item]
+            }
+        })
+
+    }
     const location = useLocation()
     const productData = location.state || []
-    console.log(productData)
+
     return (
         <>
             <section className="product-details">
@@ -19,7 +36,7 @@ const Details = () => {
                                     <th>Name:</th>
                                     <td>{productData?.item?.brand}</td>
                                 </tr>
-                                 <tr>
+                                <tr>
                                     <th>Model:</th>
                                     <td>{productData?.item?.model}</td>
                                 </tr>
@@ -47,7 +64,7 @@ const Details = () => {
                                     <th>Available:</th>
                                     <td style={{
                                         color: productData?.item?.inStock ? "green" : "red"
-                                        }}>
+                                    }}>
                                         {productData?.item?.stock}
                                     </td>
                                 </tr>
@@ -55,18 +72,12 @@ const Details = () => {
                                     <th>Description:</th>
                                     <td>{productData?.item?.description}</td>
                                 </tr>
-                                <tr style={{padding:"10px"}}>
-                                    <td><Button text={"Add to Cart"}/></td>
-
-                                    <td><Button text={"Buy Now" } /></td>
-
-                                    
+                                <tr style={{ padding: "10px" }}>
+                                    <td><button className='add-to-cart' onClick={() => handleCart(productData?.item)}>Add to Cart</button></td>
                                 </tr>
-                               
-                                
                             </tbody>
                         </table>
-                        
+
                     </figcaption>
                 </figure>
             </section>

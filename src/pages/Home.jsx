@@ -1,8 +1,9 @@
 import React from 'react'
 import "./pages.css"
-import image1 from "/images/mobile4.jpg";
+
 import { MdPhoneAndroid } from "react-icons/md";
 import { useNavigate } from 'react-router-dom';
+import Homesilick from './Homesilick';
 const Home = () => {
   const navigate=useNavigate()
   const handleClick=()=>{
@@ -17,9 +18,11 @@ const Home = () => {
           <button onClick={handleClick}>Shop Now!</button>
         </div>
 
-         <div className="home-img">
-        <img src={image1} alt="Mobile" />
-      </div>
+         <div className="image">
+          <Homesilick/>
+          </div>
+        
+     
       </section>
 
 
