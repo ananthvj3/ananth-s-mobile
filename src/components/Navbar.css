@@ -122,7 +122,16 @@ nav  ul li:hover{
   flex-direction: column;
   padding: 20px 10px;
   gap: 10px;
-  color: #000;
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e); /* deep space blue */
+color: #fff;
+}
+.close-btn{
+  color:white;
+  background-color: red;
+}
+.close-btn:hover{
+  color:black;
+  background-color: white;
 }
 
 .cart div:nth-child(1) button{

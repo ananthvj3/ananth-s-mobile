@@ -32,7 +32,7 @@ const Cart = ({ setIsOpen }) => {
         <>
             <section className="cart">
                 <div>
-                    <button onClick={() => setIsOpen(null)}>x</button>
+                    <button onClick={() => setIsOpen(null)} className='close-btn'>x</button>
                 </div>
                 <div>
                     <h2>Cart Item</h2>
@@ -57,7 +57,7 @@ const Cart = ({ setIsOpen }) => {
                                         </div>
                                     </td>
                                     <td>
-                                        <p>₹ {item?.price * 88.5}</p>
+                                        <p>₹ {(item?.qty || 1)*item?.price * 88.5}</p>
                                     </td>
                                     <td>
                                         <button onClick={() => handleDelete(item.id)} className='delete-btn'>X</button>
